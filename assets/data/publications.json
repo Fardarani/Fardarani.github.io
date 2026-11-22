@@ -41,7 +41,7 @@
       "Error estimate"
     ],
     "type": "Journal Article",
-    "citations": 5
+    "citations": 6
   },
   {
     "year": 2025,
@@ -71,7 +71,7 @@
       "Error bound"
     ],
     "type": "Journal Article",
-    "citations": 4
+    "citations": 6
   },
   {
     "year": 2020,
@@ -103,7 +103,7 @@
       "Singular kernel"
     ],
     "type": "Journal Article",
-    "citations": 2
+    "citations": 3
   },
   {
     "year": 2012,
@@ -136,7 +136,7 @@
       "Variational iteration method"
     ],
     "type": "Journal Article",
-    "citations": 14
+    "citations": 17
   },
   {
     "year": 2017,
@@ -181,7 +181,7 @@
       "Differential Equations"
     ],
     "type": "Journal Article",
-    "citations": 20
+    "citations": 22
   },
   {
     "year": 2014,
@@ -237,7 +237,7 @@
       "Chebyshev polynomials"
     ],
     "type": "Journal Article",
-    "citations": 6
+    "citations": 8
   },
   {
     "year": 2012,
@@ -253,7 +253,7 @@
       "Fractional operators"
     ],
     "type": "Journal Article",
-    "citations": 12
+    "citations": 14
   },
   {
     "year": 2013,
@@ -315,6 +315,6 @@
       "Diffusion on the sphere"
     ],
     "type": "Journal Article",
-    "citations": 0
+    "citations": 1
   }
 ]
